@@ -1,0 +1,1 @@
+Edesk package - provided as-is. Replace placeholder credentials. Don't use in production without reviewing security.
